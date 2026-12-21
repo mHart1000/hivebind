@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HiveBind dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="rules.js"></script>
+  <script defer src="ui.js"></script>
+  <script defer src="dashboard.js"></script>
+</head>
+<body class="dashboard">
+  <header class="dashboard-header"><div class="shell brand">HiveBind</div></header>
+  <main class="shell">
+    <h1>Site blocks</h1>
+    <p id="feedback" class="feedback" role="alert"></p>
+    <div class="dashboard-grid">
+      <section class="site-list" id="site-list" aria-label="Saved sites"></section>
+      <aside>
+        <section class="panel" aria-labelledby="add-title">
+          <h2 id="add-title">Add a site</h2>
+          <form id="add-site" class="input-row">
+            <label for="site-input">Hostname or URL</label>
+            <input id="site-input" type="text" placeholder="example.com" required>
+            <button type="submit" class="primary">Add site</button>
+          </form>
+          <div id="presets" class="presets" aria-label="Site presets"></div>
+        </section>
+        <section class="panel" aria-labelledby="search-title">
+          <h2 id="search-title">Search engines</h2>
+          <p id="built-in-engines" class="muted"></p>
+          <form id="add-search-host" class="input-row">
+            <label for="search-input">Additional search hostname</label>
+            <input id="search-input" type="text" placeholder="search.example.com" required>
+            <button type="submit">Add</button>
+          </form>
+          <ul id="search-hosts" class="items"></ul>
+        </section>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

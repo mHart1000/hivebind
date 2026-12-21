@@ -1,0 +1,9 @@
+{
+  "name": "hivebind",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test --experimental-test-isolation=none"
+  }
+}
